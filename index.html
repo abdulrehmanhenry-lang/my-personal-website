@@ -6,7 +6,393 @@
     <style>
         body {
             margin: 0;
+            background: #
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Rehman Mughal | My Personal Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
             background: #080808;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        header {
+            padding: 25px 15px;
+            color: #d9b66f;
+            border-bottom: 1px solid #333;
+            background: #0d0d0d;
+        }
+
+        header h2 {
+            letter-spacing: 4px;
+            margin-bottom: 18px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        nav a {
+            color: #d9b66f;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        section {
+            padding: 65px 20px;
+        }
+
+        h1, h2, h3 {
+            color: #d9b66f;
+        }
+
+        .hero {
+            padding-top: 60px;
+            padding-bottom: 65px;
+        }
+
+        .profile {
+            width: 190px;
+            height: 190px;
+            border-radius: 50%;
+            border: 4px solid #d9b66f;
+            object-fit: cover;
+            box-shadow: 0 0 30px #d9b66f55;
+        }
+
+        .hero h1 {
+            font-size: 34px;
+            margin-top: 25px;
+        }
+
+        .tagline {
+            color: #c6a45c;
+            margin: 15px 0 30px;
+            letter-spacing: 3px;
+        }
+
+        p {
+            color: #bbb;
+            line-height: 1.9;
+        }
+
+        .social-links {
+            max-width: 430px;
+            margin: 25px auto;
+        }
+
+        .social {
+            display: block;
+            padding: 19px;
+            margin: 17px 10px;
+            border: 1px solid #d9b66f;
+            border-radius: 13px;
+            background: linear-gradient(120deg, #171717, #292115);
+            color: #e4c477;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            box-shadow: 0 0 15px #d9b66f22;
+            transition: 0.3s;
+        }
+
+        .social:hover {
+            background: #d9b66f;
+            color: #080808;
+            transform: translateY(-3px);
+        }
+
+        .social small {
+            display: block;
+            font-size: 13px;
+            margin-top: 8px;
+            font-weight: normal;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            max-width: 650px;
+            margin: 20px auto;
+            padding: 30px 25px;
+            border: 1px solid #555;
+            border-radius: 14px;
+            background: #101010;
+        }
+
+        .card h3 {
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .skills-grid {
+            max-width: 750px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .skill {
+            padding: 25px 10px;
+            border: 1px solid #555;
+            border-radius: 12px;
+            background: #101010;
+            color: #e4c477;
+            font-size: 18px;
+        }
+
+        .contact-card {
+            max-width: 600px;
+            margin: auto;
+            padding: 30px 20px;
+            border: 1px solid #d9b66f;
+            border-radius: 15px;
+            background: #101010;
+        }
+
+        footer {
+            padding: 30px 15px;
+            border-top: 1px solid #333;
+            color: #888;
+            background: #0d0d0d;
+        }
+
+        @media (max-width: 450px) {
+            .hero h1 {
+                font-size: 27px;
+            }
+
+            .section-title {
+                font-size: 28px;
+            }
+
+            nav {
+                gap: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>MY WEBSITE</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME AND PROFILE -->
+
+<section class="hero" id="home">
+
+    <h1>Welcome To My World</h1>
+
+    <br><br>
+
+    <img src="profile.png"
+         class="profile"
+         alt="Abdul Rehman Mughal Profile Picture">
+
+    <h1>Abdul Rehman Mughal</h1>
+
+    <p class="tagline">✦ OFFICIAL PERSONAL PROFILE ✦</p>
+
+    <p>Welcome to my personal website.</p>
+
+    <!-- HIGHLIGHTED SOCIAL LINKS -->
+
+    <div class="social-links">
+
+        <a class="social"
+           href="https://www.snapchat.com/add/abdulr253399"
+           target="_blank"
+           rel="noopener noreferrer">
+            👻 SNAPCHAT
+            <small>@abdulr253399</small>
+        </a>
+
+        <a class="social"
+           href="https://www.instagram.com/abdul.rehman_sarghodha/"
+           target="_blank"
+           rel="noopener noreferrer">
+            📸 INSTAGRAM
+            <small>@abdul.rehman_sarghodha</small>
+        </a>
+
+        <a class="social"
+           href="https://www.tiktok.com/@786sajid0abdulrehman"
+           target="_blank"
+           rel="noopener noreferrer">
+            ♪ TIKTOK
+            <small>Visit My TikTok</small>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ABOUT ME -->
+
+<section id="about">
+
+    <h1 class="section-title">About Me</h1>
+
+    <div class="card">
+        <h3>Who Am I?</h3>
+
+        <p>My name is Abdul Rehman Mughal.</p>
+
+        <p>My father name is Sajid Iqbal Mughal.</p>
+
+        <p>I love creativity, technology and learning new things.</p>
+
+        <p>My goal is to learn, grow and achieve success.</p>
+    </div>
+
+</section>
+
+<!-- MY SKILLS -->
+
+<section id="skills">
+
+    <h1 class="section-title">My Skills</h1>
+
+    <div class="skills-grid">
+
+        <div class="skill">Creativity</div>
+
+        <div class="skill">Learning</div>
+
+        <div class="skill">Technology</div>
+
+        <div class="skill">HTML</div>
+
+        <div class="skill">Web Designing</div>
+
+        <div class="skill">Communication</div>
+
+    </div>
+
+</section>
+
+<!-- MY PROJECTS -->
+
+<section id="projects">
+
+    <h1 class="section-title">My Projects</h1>
+
+    <div class="card">
+
+        <h3>My First Website</h3>
+
+        <p>
+            Created with HTML, CSS and JavaScript.
+        </p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>My Personal Website</h3>
+
+        <p>
+            My own personal website with a luxury
+            black and gold design.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- CONTACT ME -->
+
+<section id="contact">
+
+    <h1 class="section-title">CONTACT ME</h1>
+
+    <div class="contact-card">
+
+        <h3>Stay Connected With Me</h3>
+
+        <p>Thank you for visiting my website!</p>
+
+        <p>Follow me on my social media accounts.</p>
+
+        <div class="social-links">
+
+            <a class="social"
+               href="https://www.snapchat.com/add/abdulr253399"
+               target="_blank"
+               rel="noopener noreferrer">
+                SNAPCHAT
+                <small>@abdulr253399</small>
+            </a>
+
+            <a class="social"
+               href="https://www.instagram.com/abdul.rehman_sarghodha/"
+               target="_blank"
+               rel="noopener noreferrer">
+                INSTAGRAM
+                <small>@abdul.rehman_sarghodha</small>
+            </a>
+
+            <a class="social"
+               href="https://www.tiktok.com/@786sajid0abdulrehman"
+               target="_blank"
+               rel="noopener noreferrer">
+                TIKTOK
+                <small>Visit My TikTok</small>
+            </a>
+
+        </div>
+
+        <a href="mailto:abdulrehmanhenry@gmail.com"
+           style="color:#d9b66f;">
+            Send Me an Email
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Abdul Rehman Mughal</p>
+    <p>All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+;
             color: white;
             font-family: Arial, sans-serif;
             text-align: center;
